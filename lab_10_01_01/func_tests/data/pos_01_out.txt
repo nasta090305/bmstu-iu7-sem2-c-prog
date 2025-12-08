@@ -1,0 +1,6 @@
+eggs
+89
+cola
+99
+cheese
+150

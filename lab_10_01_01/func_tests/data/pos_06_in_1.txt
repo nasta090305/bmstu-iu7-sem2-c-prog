@@ -1,0 +1,4 @@
+milk
+70
+sausages
+250
